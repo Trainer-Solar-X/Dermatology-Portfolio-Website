@@ -1,0 +1,11 @@
+{
+  "title": "Dr. Manlio Website Redesign",
+  "description": "Explore dermatology services, patient education, and office hours for Dr. Manlio Dermatology in Lake Nona and Kissimmee.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
